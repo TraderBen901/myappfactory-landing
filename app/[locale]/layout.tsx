@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { locales, type Locale } from '@/i18n';
 import { Providers } from '@/components/Providers';
@@ -39,6 +39,8 @@ export default async function LocaleLayout({
   params: { locale: string };
 }) {
   if (!locales.includes(locale as Locale)) notFound();
+  // Langue lue dans l'adresse : les pages sont générées à l'avance au lieu d'être recalculées à chaque visite
+  setRequestLocale(locale);
 
   const messages = await getMessages();
 

@@ -1,3 +1,4 @@
+import { setRequestLocale } from 'next-intl/server';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { Problem } from '@/components/Problem';
@@ -13,7 +14,8 @@ import { Team } from '@/components/Team';
 import { FinalCTA } from '@/components/FinalCTA';
 import { Footer } from '@/components/Footer';
 
-export default function HomePage() {
+export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   return (
     <>
       <Header />

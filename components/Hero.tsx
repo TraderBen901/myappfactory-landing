@@ -1,7 +1,4 @@
-'use client';
-
 import { useTranslations } from 'next-intl';
-import { motion } from 'framer-motion';
 import { Button } from './ui/Button';
 import { SectionLabel } from './ui/SectionLabel';
 import { HeroScene, type HeroSceneLabels } from './HeroScene';
@@ -27,49 +24,30 @@ export function Hero() {
   // Texte hero — réutilisé en mobile (flow) et desktop (overlay)
   const HeroContent = () => (
     <>
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
+      <div className="hero-in">
         <SectionLabel>{t('eyebrow')}</SectionLabel>
-      </motion.div>
+      </div>
 
-      <motion.h1
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.1 }}
-        className="mt-5 text-h1 font-semibold"
-      >
+      <h1 className="hero-rise mt-5 text-h1 font-semibold [animation-delay:100ms]">
         {t('title')}{' '}
         <span className="relative inline-block text-accent">
           {t('titleAccent')}
           <span className="absolute -bottom-1 left-0 h-1 w-full bg-accent/30" />
         </span>
-      </motion.h1>
+      </h1>
 
-      <motion.p
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.2 }}
-        className="mt-5 max-w-md text-base text-text-muted md:text-lg"
-      >
+      <p className="hero-rise mt-5 max-w-md text-base text-text-muted [animation-delay:200ms] md:text-lg">
         {t('subtitle')}
-      </motion.p>
+      </p>
 
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.3 }}
-        className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
-      >
+      <div className="hero-in mt-8 flex flex-col gap-3 [animation-delay:300ms] sm:flex-row sm:flex-wrap sm:items-center">
         <Button href="#contact" variant="primary" size="md">
           {t('ctaPrimary')}
         </Button>
         <Button href="#work" variant="secondary" size="md" arrow={false}>
           {t('ctaSecondary')}
         </Button>
-      </motion.div>
+      </div>
     </>
   );
 
@@ -107,18 +85,13 @@ export function Hero() {
       </div>
 
       {/* ── Stats — 1 col mobile, 3 cols tablette+ ──── */}
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.5 }}
-        className="container-x"
-      >
+      <div className="hero-in container-x [animation-delay:500ms]">
         <div className="grid grid-cols-1 gap-6 py-8 sm:grid-cols-3 md:py-12">
           <Stat label={t('stats.speedLabel')} value={t('stats.speed')} />
           <Stat label={t('stats.packsLabel')} value={t('stats.packs')} />
           <Stat label={t('stats.aiLabel')} value={t('stats.ai')} />
         </div>
-      </motion.div>
+      </div>
 
     </section>
   );

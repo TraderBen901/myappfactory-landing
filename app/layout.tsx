@@ -7,10 +7,12 @@ const inter = Inter({
   display: 'swap',
 });
 
+// Police secondaire (petits libellés) : pas préchargée, pour laisser la bande passante au texte principal
 const mono = JetBrains_Mono({
   subsets: ['latin'],
   variable: '--font-mono',
   display: 'swap',
+  preload: false,
 });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

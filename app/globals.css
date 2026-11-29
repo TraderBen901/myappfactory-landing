@@ -136,6 +136,29 @@ body {
   }
 }
 
+/* Entrée du hero en CSS : le texte s'affiche dès la première image, sans attendre le JavaScript.
+   Le titre et le sous-titre glissent sans fondu : un texte transparent ne compte pas comme affiché pour Google (LCP). */
+@keyframes hero-rise {
+  from { transform: translateY(14px); }
+  to { transform: none; }
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-rise {
+  animation: hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hero-in {
+  animation: hero-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise,
+  .hero-in {
+    animation: none;
+  }
+}
+
 /* Petites animations des écrans de démonstration (section « Déjà en production »), rejouées au survol */
 @keyframes demo-in {
   from { opacity: 0; transform: translateY(7px); }

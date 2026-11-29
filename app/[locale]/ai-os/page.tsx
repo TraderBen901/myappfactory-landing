@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { AiosHero } from '@/components/aios/AiosHero';
@@ -30,7 +30,8 @@ export async function generateMetadata({
   };
 }
 
-export default function AiOsPage() {
+export default function AiOsPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   return (
     <>
       <Header />

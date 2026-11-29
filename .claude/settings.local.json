@@ -2,7 +2,34 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:haroldproject.com)",
-      "WebFetch(domain:tell-e.tech)"
+      "WebFetch(domain:tell-e.tech)",
+      "Bash(dir \"C:\\\\Users\\\\bschi\\\\OneDrive\\\\MyAppFactory\\\\public\\\\apps\")",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(dir \"C:\\\\Users\\\\bschi\\\\OneDrive\\\\MyAppFactory\\\\app\")",
+      "Bash(dir \"C:\\\\Users\\\\bschi\\\\OneDrive\\\\MyAppFactory\\\\public\")",
+      "Bash(git add *)",
+      "Bash(ls -la \"C:/Users/bschi/\" 2>/dev/null | grep -iE \"app|project|landing|site|web|claude\" | head -30)",
+      "Read(//c/AI OS/AI OS/html/**)",
+      "Read(//c/AI OS/AI OS/**)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/fr.json','utf8'\\)\\); console.log\\('fr.json OK'\\)\")",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/en.json','utf8'\\)\\); console.log\\('en.json OK'\\)\")",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Read(//tmp/**)",
+      "Bash(npx eslint *)",
+      "Bash(npx next *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/fr.json','utf8'\\)\\); JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/en.json','utf8'\\)\\); console.log\\('FR + EN JSON OK'\\)\")",
+      "Bash(echo \"---exit:$?---\")",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/fr.json','utf8'\\)\\); JSON.parse\\(require\\('fs'\\).readFileSync\\('messages/en.json','utf8'\\)\\); console.log\\('JSON OK'\\)\")",
+      "Bash(echo \"---tsc exit:$?---\")",
+      "Bash(git fetch *)",
+      "Bash(git rebase *)",
+      "Bash(git stash *)",
+      "Bash(GIT_EDITOR=true git rebase --continue)"
     ]
   }
 }

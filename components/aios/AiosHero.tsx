@@ -1,7 +1,4 @@
-'use client';
-
 import { useTranslations, useLocale } from 'next-intl';
-import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/Button';
 
 export function AiosHero() {
@@ -12,92 +9,50 @@ export function AiosHero() {
     <section className="relative overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
       <div className="container-x">
         {/* Kicker — marque · produit · tagline */}
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5 }}
-          className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-text-muted"
-        >
+        <p className="hero-in font-mono text-xs font-semibold uppercase tracking-[0.16em] text-text-muted">
           {t('brand')} · <span className="text-accent-2">{t('product')}</span> · {t('tagline')}
-        </motion.p>
+        </p>
 
         {/* Titre principal — très grand */}
-        <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="mt-6 max-w-[18ch] text-display font-semibold tracking-tight"
-        >
+        <h1 className="hero-rise mt-6 max-w-[18ch] text-display font-semibold tracking-tight [animation-delay:100ms]">
           {t('title')}
-        </motion.h1>
+        </h1>
 
         {/* Définition — acronyme + analogie (pour les non-techniques) */}
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.15 }}
-          className="mt-6 max-w-2xl text-base font-medium text-text md:text-lg"
-        >
+        <p className="hero-rise mt-6 max-w-2xl text-base font-medium text-text md:text-lg [animation-delay:150ms]">
           {t.rich('definition', {
             g: (c) => <em className="not-italic font-semibold text-accent">{c}</em>,
           })}
-        </motion.p>
+        </p>
 
         {/* Sous-titre — contient <k> */}
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.25 }}
-          className="mt-5 max-w-2xl text-lg font-medium text-text md:text-xl"
-        >
+        <p className="hero-rise mt-5 max-w-2xl text-lg font-medium text-text md:text-xl [animation-delay:250ms]">
           {t.rich('subtitle', {
             k: (c) => <em className="not-italic font-semibold text-accent-2">{c}</em>,
             g: (c) => <em className="not-italic font-semibold text-accent">{c}</em>,
           })}
-        </motion.p>
+        </p>
 
         {/* Sous-titre secondaire */}
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.3 }}
-          className="mt-4 max-w-2xl text-text-muted"
-        >
+        <p className="hero-rise mt-4 max-w-2xl text-text-muted [animation-delay:300ms]">
           {t('subtitle2')}
-        </motion.p>
+        </p>
 
         {/* CTA */}
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.4 }}
-          className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
-        >
+        <div className="hero-in mt-9 flex flex-col gap-3 sm:flex-row sm:items-center [animation-delay:400ms]">
           <Button href={`/${locale}#contact`} variant="primary">
             {t('ctaPrimary')}
           </Button>
           <Button href="#architecture" variant="secondary" arrow={false}>
             {t('ctaSecondary')}
           </Button>
-        </motion.div>
+        </div>
 
         {/* Ligne live — point pulsé */}
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.5 }}
-          className="mt-8 flex items-center gap-2.5 font-mono text-xs text-text-muted"
-        >
+        <div className="hero-in mt-8 flex items-center gap-2.5 font-mono text-xs text-text-muted [animation-delay:500ms]">
           <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-accent" />
           {t('live')}
-        </motion.div>
+        </div>
       </div>
     </section>
   );
