@@ -316,7 +316,9 @@ export function SallyLanding() {
               {t('hero.title')} <span className="text-accent">{t('hero.titleAccent')}</span>
             </h1>
             <p className="mt-5 max-w-md text-base text-text-muted md:text-lg">{t('hero.subtitle')}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            {/* Empilés dès lg : la colonne est trop étroite pour deux boutons côte à côte avec Inter,
+                et un retour à la ligne décidé par la police faisait sauter la page à son chargement */}
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:flex-col lg:items-start">
               <Button href={contact} variant="primary" size="md">
                 {t('hero.ctaPrimary')}
               </Button>

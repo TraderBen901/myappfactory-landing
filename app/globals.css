@@ -136,6 +136,47 @@ body {
   }
 }
 
+/* Police de secours d'Inter, une par graisse, calibrée sur les textes du site (largeur Inter / largeur Arial).
+   Next.js n'en calcule qu'une pour toutes les graisses : les titres semi-gras étaient 1,2 % trop étroits
+   et passaient à la ligne différemment une fois Inter chargée (saut de page sur mobile).
+   ascent/descent = métriques d'Inter (0,96875 / 0,2415) divisées par size-adjust. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('ArialMT');
+  font-weight: 100 450;
+  size-adjust: 106.2%;
+  ascent-override: 91.22%;
+  descent-override: 22.74%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('ArialMT');
+  font-weight: 451 550;
+  size-adjust: 107.23%;
+  ascent-override: 90.34%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 551 650;
+  size-adjust: 101.15%;
+  ascent-override: 95.77%;
+  descent-override: 23.88%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 651 900;
+  size-adjust: 102.1%;
+  ascent-override: 94.88%;
+  descent-override: 23.65%;
+  line-gap-override: 0%;
+}
+
 /* Entrée du hero en CSS : le texte s'affiche dès la première image, sans attendre le JavaScript.
    Le titre et le sous-titre glissent sans fondu : un texte transparent ne compte pas comme affiché pour Google (LCP). */
 @keyframes hero-rise {
