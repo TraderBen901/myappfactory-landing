@@ -264,11 +264,24 @@
   },
   "team": {
     "eyebrow": "The team",
-    "title": "Three co-founders, three engineers.",
-    "subtitle": "All three hold a master's degree in engineering. Their profiles complement each other and together cover the whole application, from the screens to the databases.",
+    "title": "Three co-founders.",
+    "subtitle": "Three complementary profiles that together cover the whole application, from the screens to the databases.",
     "role": "Co-founder",
-    "degree": "MSc in Engineering",
     "linkLabel": "LinkedIn profile",
+    "members": {
+      "dominique": {
+        "focus": "Back-end and code review",
+        "bio": "MSc in electrical and computer engineering (UCLouvain). Over thirty years of software development, from Proximus and PwC to his own software company, and managing director of Moonoia, a document AI specialist. At MyAppFactory, he designs the back-end and reviews the code before every release."
+      },
+      "arnaud": {
+        "focus": "Databases and sales",
+        "bio": "MSc in aerospace engineering (UCLouvain) and executive master in management (Solvay). Nine years of engineering and selling simulation software at ANSYS, head of sales at SWISSto12, now Chief Customer Officer at Moonoia. At MyAppFactory, he bridges the screens and the server: databases and client relations."
+      },
+      "benoit": {
+        "focus": "Front-end and sales",
+        "bio": "MSc in engineering (ULiège), with management and finance training at HEC Liège. He opened EVS's US office, managed investment funds and founded HaRold, now a MyAppFactory app. At MyAppFactory, he builds the application screens and remains your first sales contact."
+      }
+    },
     "linkAria": "{name}'s LinkedIn profile (opens in a new tab)"
   },
   "cta": {

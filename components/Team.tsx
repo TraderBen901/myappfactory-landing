@@ -8,7 +8,7 @@ import { Linkedin } from 'lucide-react';
 import { SectionLabel } from './ui/SectionLabel';
 
 // Les trois cofondateurs, dans l'ordre donné par Benoît. Noms, liens et photos : profils LinkedIn publics (photos du 04/11/2026).
-// Choix de Benoît (14/11/2026) : tous trois ingénieurs civils, profils complémentaires, sans étiquette par personne.
+// Rôle de chacun : donné par Benoît (02/12/2026). Parcours : profils LinkedIn lus le 02/12/2026.
 const MEMBERS = [
   { key: 'dominique', name: 'Dominique Daue', photo: '/team/dominique-daue.jpg', linkedin: 'https://www.linkedin.com/in/dominique-daue-8399528/' },
   { key: 'arnaud', name: 'Arnaud Boland', photo: '/team/arnaud-boland.jpg', linkedin: 'https://www.linkedin.com/in/arnaudboland/' },
@@ -61,7 +61,8 @@ export function Team() {
                 {/* Sur tablette, les cartes sont étroites : le nom garde la place de deux lignes,
                     pour que les trois cartes restent alignées. */}
                 <h3 className="mt-3 flex items-center text-2xl font-semibold tracking-tight md:max-lg:min-h-[4rem]">{m.name}</h3>
-                <p className="mb-7 mt-3 text-text-muted">{t('degree')}</p>
+                <p className="mt-2 font-medium text-accent">{t(`members.${m.key}.focus`)}</p>
+                <p className="mb-7 mt-4 text-sm leading-relaxed text-text-muted">{t(`members.${m.key}.bio`)}</p>
 
                 {/* mt-auto : les trois boutons restent alignés en bas, même si un nom passe sur deux lignes */}
                 <a

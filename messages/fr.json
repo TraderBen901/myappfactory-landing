@@ -264,11 +264,24 @@
   },
   "team": {
     "eyebrow": "L'équipe",
-    "title": "Trois cofondateurs, trois ingénieurs civils.",
+    "title": "Trois cofondateurs.",
     "subtitle": "Trois profils complémentaires, qui couvrent ensemble toute l'application, des écrans aux bases de données.",
     "role": "Cofondateur",
-    "degree": "Ingénieur civil",
     "linkLabel": "Profil LinkedIn",
+    "members": {
+      "dominique": {
+        "focus": "Back-end et vérification du code",
+        "bio": "Ingénieur civil en électronique et informatique (UCLouvain). Plus de trente ans de développement logiciel, de Proximus et PwC à sa propre société de logiciels, et administrateur délégué de Moonoia, spécialiste de l'IA appliquée aux documents. Chez MyAppFactory, il conçoit le back-end et relit le code avant chaque mise en production."
+      },
+      "arnaud": {
+        "focus": "Bases de données et ventes",
+        "bio": "Ingénieur civil en aérospatiale (UCLouvain) et executive master en management (Solvay). Neuf ans d'ingénierie et de vente de logiciels de simulation chez ANSYS, responsable commercial chez SWISSto12, aujourd'hui Chief Customer Officer de Moonoia. Chez MyAppFactory, il fait le lien entre les écrans et le serveur : bases de données et relation client."
+      },
+      "benoit": {
+        "focus": "Front-end et ventes",
+        "bio": "Ingénieur civil (ULiège), formé à la gestion et à la finance à HEC Liège. Il a ouvert le bureau américain d'EVS, géré des fonds d'investissement et fondé HaRold, devenue une application MyAppFactory. Chez MyAppFactory, il construit les écrans des applications et reste votre premier interlocuteur commercial."
+      }
+    },
     "linkAria": "Profil LinkedIn de {name} (nouvel onglet)"
   },
   "cta": {
